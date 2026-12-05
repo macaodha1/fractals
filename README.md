@@ -11,4 +11,4 @@ There is a function that produces individual frames and also a function that zoo
 - ffmpeg
 
 # Examples
-![example image](https://github.com/macaodha1/Fractals/example_image1.png")
+![example image](example_image1.png)
